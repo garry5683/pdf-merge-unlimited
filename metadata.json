@@ -1,0 +1,5 @@
+{
+  "name": "Pro PDF Merger",
+  "description": "Production-grade PDF merging tool with chunked uploads and streaming processing for massive files.",
+  "requestFramePermissions": []
+}
